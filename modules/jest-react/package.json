@@ -15,8 +15,8 @@
     "!**/__tests__"
   ],
   "dependencies": {
-    "@rbxts-js/luau-polyfill": "^1.2.3-ts.1",
-    "@rbxts-js/jest-globals": "^3.13.3-ts.1",
+    "@rbxts-js/luau-polyfill": "^1.2.5-ts.1",
+    "@rbxts-js/jest-globals": "^3.21.0-ts.1",
     "@rbxts-js/react-globals": "workspace:^",
     "@rbxts-js/shared": "workspace:^"
   }
