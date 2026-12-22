@@ -8,6 +8,7 @@
   "license": "MIT",
   "main": "src/init.lua",
   "types": "src/index.d.ts",
+  "sideEffects": false,
   "files": [
     "src",
     "default.project.json",
